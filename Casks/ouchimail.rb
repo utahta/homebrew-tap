@@ -1,6 +1,6 @@
 cask "ouchimail" do
-  version "0.4.0"
-  sha256 "bdef99a2b5873dca54b9d0a105c5b9d6415b8acb24ce4a28e89185e58cf490da"
+  version "0.5.0"
+  sha256 "ab665ec90ceb3551c940948fd7413301ca3c1cf31f130d4c0d1839a50de3a205"
 
   url "https://github.com/utahta/ouchimail/releases/download/v#{version}/ouchimail-#{version}-arm64-mac.zip"
   name "ouchimail"
